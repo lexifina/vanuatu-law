@@ -1,0 +1,14 @@
+Commencement: 28 May 1984
+
+CIVIL AVIATION REGULATIONS
+
+Order 22 of 1984
+Order 27 of 1985
+Order 54 of 1985
+Order 32 of 1988
+Order 21 of 1993
+Order 16 of 2002
+
+ARRANGEMENT OF REGULATIONS
+
+PART 1 - PRELIMINARY
