@@ -1,0 +1,14 @@
+LAWS OF THE REPUBLIC OF VANUATU
+Consolidated Edition 2006
+
+MINIMUM WAGE AND MINIMUM WAGES BOARD (Statutory Orders)
+[CAP. 182]
+
+Commencement: 26 October 1987
+
+MINIMUM WAGE AND MINIMUM WAGES BOARD REGULATIONS
+
+Order 56 of 1987
+Order 27 of 1991
+Order 5 of 1995
+Order 43 of 2005
