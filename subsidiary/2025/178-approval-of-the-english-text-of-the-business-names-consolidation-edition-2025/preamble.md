@@ -1,0 +1,13 @@
+Commencement: 2 July 1990 (Parts 1, 2, 4, 5),
+ 1 January 1991 (Part 3)
+
+CHAPTER 211
+
+Act 6 of 1990
+Act 19 of 2013
+Act 10 of 2015
+Act 24 of 2024
+
+ARRANGEMENT OF SECTIONS
+
+PART 1 – PRELIMINARY PROVISIONS
