@@ -1,0 +1,11 @@
+LAWS OF THE REPUBLIC OF VANUATU
+Consolidated Edition 2006
+
+ (Statutory Orders)
+[CAP. ]
+
+Commencement: 1 January 1995
+
+PORT VILA URBAN LAND LEASES SELECTION COMMITTEE RULES
+
+Order 26 of 1995
