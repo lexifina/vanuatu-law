@@ -1,0 +1,123 @@
+Entrée en vigueur, le 25 février 2002
+
+CHAPITRE 274
+
+L 24 de 2001
+
+SOMMAIRE
+
+TITRE 1 – DISPOSITIONS PRÉLIMINAIRES
+1.
+Définitions
+
+TITRE 2 – INSTITUT DE TECHNOLOGIE DE
+
+VANUATU
+2.
+Établissement de l’Institut de Technologie de
+Vanuatu
+3.
+Objectifs de l’Institut
+4.
+Fonctions de l’Institut
+5.
+Pouvoirs de l’Institut
+
+TITRE 3 – CONSEIL DE L’INSTITUT DE
+TECHNOLOGIE DE VANUATU
+Sous-titre 1 – Établissement, fonctions et
+pouvoirs
+6.
+Établissement du Conseil
+7.
+Fonctions du Conseil
+8.
+Pouvoirs du Conseil
+9.
+Le Conseil doit tenir compte de la politique
+gouvernementale et d’autres questions
+
+Sous-titre 2 – Constitution du conseil et
+réunions
+10. Composition du Conseil
+11. Application de la Loi relative au code de
+conduite des hautes autorités
+12. Président et vice-président
+13. Révocation et démission des membres
+14. Vacances et membres par intérim
+15. Indemnités des membres nommés
+16. Réunions du Conseil
+
+Sous-titre 3 – Questions diverses
+17. Devoirs à l'égard du proviseur et d’autres
+membres du personnel
+18. Délégation
+19. Comités
+20. Règles
+
+TITRE 4 – DIRECTION ET PERSONNEL
+21. Proviseur
+22. Proviseurs adjoints
+23. Autres membres du personnel
+24. Nomination au mérite
+25. Dispositions transitoires
+
+TITRE 5 – QUESTIONS FINANCIÈRES ET
+
+DIVERSES
+26. Fonds de l’Institut
+27. Comptes et vérification des comptes
+28. Rapport annuel
+29. Cession d'actifs
+30. Arrêtés
+
+Portant création de l’Institut de Technologie de Vanuatu et prévoyant les dispositions
+connexes.
+
+TITRE 1 – DISPOSITIONS PRÉLIMINAIRES
+
+1.
+Définitions
+Dans la présente loi, sous réserve du contexte :
+
+"Conseil" désigne le Conseil de l’Institut de Technologie de Vanuatu établi par l’article 6 ;
+
+"Directeur général" désigne le Directeur général du ministère ;
+
+"enseignement technique, professionnel et continu" inclut le lieu de travail et l’enseignement
+auxiliaire, formel et informel ;
+
+"Institut" désigne l’Institut de Technologie de Vanuatu établi par l’article 2 ;
+
+"membre" désigne un membre du Conseil et inclut un membre par intérim ;
+
+"ministère" désigne le ministère de l’enseignement technique, professionnel et continu ;
+
+"ministre" désigne le Ministre de l’enseignement technique, professionnel et continu ;
+
+"personnel" désigne :
+
+a)
+le proviseur ;
+
+b)
+les proviseurs adjoints ;
+
+c)
+le personnel enseignant de l’Institut ; ou
+
+d)
+le personnel auxiliaire de l’Institut ;
+
+"personnel auxiliaire" désigne le personnel administratif nommé par le Conseil conformément
+à l'article 23.3) ;
+
+"personnel enseignant" désigne le personnel enseignant nommé par la Commission de
+l’enseignement conformément à l'article 23.1).
+
+"proviseur" désigne le proviseur de l’Institut.
+
+TITRE 2 – INSTITUT DE TECHNOLOGIE DE VANUATU
+
+2.
+Établissement de l’Institut de Technologie de Vanuatu
