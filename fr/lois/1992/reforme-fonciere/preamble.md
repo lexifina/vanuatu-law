@@ -1,0 +1,17 @@
+Entrée en vigueur, le 10 aout 1992
+
+CHAPITRE 123
+
+RC 31 de 1980
+L 6 de 1981
+L 32 de 1985
+L 6 de 1992
+L 35 de 2000
+L 31 de 2013
+L 11 de 2014
+L 1 de 2017
+L 1 de 2020
+
+SOMMAIRE
+
+TITRE 1 - DÉFINITIONS
