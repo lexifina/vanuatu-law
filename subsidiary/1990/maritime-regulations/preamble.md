@@ -1,0 +1,14 @@
+Commencement: 3 September 1990
+
+MARITIME REGULATIONS
+
+Order 25 of 1990
+Order 21 of 1998
+
+Order 29 of 1997
+Order 5 of 1999
+Order 35 of 2005
+
+ARRANGEMENT OF REGULATIONS
+
+CHAPTER 1 – GENERAL
