@@ -1,0 +1,7 @@
+Commencement: 14 February 2005
+
+CHAPTER 296
+
+Act 34 of 2003
+
+ARRANGEMENT OF SECTIONS
