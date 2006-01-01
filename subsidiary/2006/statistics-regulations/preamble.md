@@ -1,0 +1,9 @@
+LAWS OF THE REPUBLIC OF VANUATU
+Consolidated Edition 2006
+
+STATISTICS (Statutory Orders)
+[CAP. 83]
+
+STATISTICS REGULATIONS
+
+Joint Rules 9 of 1974
