@@ -1,0 +1,14 @@
+Commencement: 3 February 2003
+
+CHAPTER 285
+
+Act 14 of 2002
+Act 31 of 2005
+Act 11 of 2012
+Act 28 of 2014
+Act 6 of 2016
+Act 36 of 2017
+
+ARRANGEMENT OF SECTIONS
+
+PART 1 – PRELIMINARY
