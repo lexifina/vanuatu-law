@@ -1,0 +1,25 @@
+REPUBLIC OF VANUATU
+ELECTORAL
+MISSION
+BLI
+NA
+Order No.
+of 2018
+pursuant to sections 27 and 28 of the Representation of the People Act [CAP. 146], THE
+ELECTORAL COMMTSSTON HEREBy pUBL|SHES the name of candidate qualified to contest the
+Tanna constituency by-election scheduled to be held on Tuesday 25 September 2018.
+CONSTTTUENCY OF TANNA 1 SEAT (1 CANDIDATE)
+CANDIDATE
+AFFILIATION
+1. PETER MARCEL NIKIATU IAVIS
+KIA KOE PARTY
+MADE AT PORT VILA THtS WEDNESDAY 5TH SEPTEMBER 2018
+MARTIN J TETE
+CHAIRMAN
+EM TEMA
+LINNES M TARIANGA
+MEMBER
+MEMBER
+E.ESrGTI
+ffiil
+ffioEs
