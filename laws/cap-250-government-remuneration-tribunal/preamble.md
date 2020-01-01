@@ -3,6 +3,8 @@ Commencement: 21 September 1998
 CHAPTER 250
 
 Act 20 of 1998
+Act 1 of 2008
+Act 16 of 2016
 
 ARRANGEMENTS OF SECTIONS
 
@@ -36,6 +38,7 @@ Meetings
 PART 3 – FUNCTIONS, RESPONSIBILITIES AND
 POWERS OF THE TRIBUNAL
 13. Functions of the Tribunal
+13A. Responsibility of the Tribunal
 14. Implementation of determinations of Tribunal
 15. Release of determinations
 16. Criteria for Tribunal
