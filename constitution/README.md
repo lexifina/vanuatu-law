@@ -1,13 +1,13 @@
 # Constitution of the Republic of Vanuatu
 
-Constitution · 1 versions, from 2020-04-29 (latest in force: 2020-04-29) · <https://parliament.gov.vu/images/constitution.pdf>
+Constitution · 2 versions, from 2020-04-29 (latest in force: 2024-09-12) · <https://parliament.gov.vu/images/constitution.pdf>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 0 |  |
 | Art. 2 | [art-002.md](art-002.md) | 0 |  |
 | Art. 3 | [art-003.md](art-003.md) | 0 |  |
-| Art. 4 | [art-004.md](art-004.md) | 0 |  |
+| Art. 4 | [art-004.md](art-004.md) | 1 | 2024-09-12 |
 | Art. 5 | [art-005.md](art-005.md) | 0 |  |
 | Art. 6 | [art-006.md](art-006.md) | 0 |  |
 | Art. 7 | [art-007.md](art-007.md) | 0 |  |
@@ -21,6 +21,8 @@ Constitution · 1 versions, from 2020-04-29 (latest in force: 2020-04-29) · <ht
 | Art. 15 | [art-015.md](art-015.md) | 0 |  |
 | Art. 16 | [art-016.md](art-016.md) | 0 |  |
 | Art. 17 | [art-017.md](art-017.md) | 0 |  |
+| Art. 17A | [art-017a.md](art-017a.md) | 1 | 2024-09-12 |
+| Art. 17B | [art-017b.md](art-017b.md) | 1 | 2024-09-12 |
 | Art. 18 | [art-018.md](art-018.md) | 0 |  |
 | Art. 19 | [art-019.md](art-019.md) | 0 |  |
 | Art. 20 | [art-020.md](art-020.md) | 0 |  |
@@ -102,3 +104,22 @@ Constitution · 1 versions, from 2020-04-29 (latest in force: 2020-04-29) · <ht
 | Preamble | [preamble.md](preamble.md) | 0 |  |
 | Schedule 1 | [sch-1.md](sch-1.md) | 0 |  |
 | Schedule 2 | [sch-2.md](sch-2.md) | 0 |  |
+
+## Versions and sources
+
+| In force from | Text | Source |
+| --- | --- | --- |
+| 2020-04-29 | Laws of the Republic of Vanuatu, Consolidated Edition 2020 (Acts 10 of 1980, 15 of 1981, 20 of 1983, 24 of 2006, 27 of 2013) | <https://parliament.gov.vu/images/constitution.pdf> |
+| 2024-09-12 | Constitution (Eighth) (Amendment) Act No. 21 of 2023: item 1 amends subarticle 4(3); item 2 inserts Articles 17A and 17B (supported at the national referendum of 29 May 2024, Article 86). Assent 29 December 2023; commenced on publication in Official Gazette No. 66 of 12 September 2024 | <https://electoral.gov.vu/images/PDFs/Official%20Gazette%20Political%20Parties%20Act%202024%20dated%2012%20September%202024.pdf> |
+
+The Act's item 3 (transitional: members elected before item 2 commenced had 3 months to affiliate) is not part of the
+Constitution's text. The text after the Act was checked against the Constitution of the Republic of Vanuatu
+Consolidation Edition 2025 (Order No. 65 of 2025, made 25 April 2025), the official consolidation as amended to
+Act 21 of 2023: <https://parliament.gov.vu/bills-laws/archive/904/file>.
+
+Retrieved 2026-12-09. sha256 of the source files:
+
+- Official Gazette No. 66 of 2024 (PDF): `ed916ceea899622e84deec157faf1f4f36bc3e6e35d690931de58c35063040d0`
+- Consolidation Edition 2025, English (PDF): `62f45dc1b95c3d994eaf6bcc38a03753a7c30b28845b719211e0939ed1058d40`
+
+Reproduce with `python -X utf8 tools/constitution/append.py --repo .` (see its docstring).
