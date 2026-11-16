@@ -1,5 +1,10 @@
 # Vanuatu: law history in git
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="data/effort-dark.svg">
+<img alt="Vanuatu law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
+</picture>
+
 The law of Vanuatu as a git history: one file per article, one commit per version on the day it took effect, and the act that made each change as the commit's author. So far it holds one law, the Constitution, in one version: the oldest text available here, credited to its publisher because the earlier texts are not here. A later version would be added as a new commit, so that `git log` and `git blame` show each change from this version on.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Vanuatu's national law, which global-law reads at `vanuatu/national/acts/`.
