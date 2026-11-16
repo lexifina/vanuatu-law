@@ -57,6 +57,7 @@ The version is credited to the publisher, the Parliament of the Republic of Vanu
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, compares it with the corpus file by file, and checks that every commit's trailers parse, with no merge commits and no commit dated in the future; it found no mismatch in this build. [`REPRODUCE.md`](REPRODUCE.md) was written before that check ran and still says it was not yet run.
 - The text is the PDF's own text layer, with no OCR; page headers and page numbers were removed, broken dash glyphs normalised and wrapped lines joined (see [`LICENSE`](LICENSE)).
 - `tools/build.py` writes the history from the corpus in one pass, so the same corpus gives the same commit hashes; [`data/corpus.sha256`](data/corpus.sha256) holds the corpus's hash. No second build has been compared yet.
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
@@ -76,6 +77,10 @@ The version is credited to the publisher, the Parliament of the Republic of Vanu
 See [`LICENSE`](LICENSE). The text is the Parliament of Vanuatu's publication of the Constitution, reproduced unchanged in its wording with attribution; Vanuatu's Copyright and Related Rights Act No. 42 of 2000 has no clause excluding legislation from protection, and the text will be removed if the Parliament or the Government of Vanuatu asks. Lexifina's tools, README and other material are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
+
+## Visualisations
+
+- [visualisations/](visualisations/): charts drawn from this repository. Not drawn yet.
 
 ## More
 
