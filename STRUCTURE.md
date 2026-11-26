@@ -5,7 +5,8 @@ One folder per law, one file per section, one commit per version on the day it t
 | Folder | What it holds | Example |
 | --- | --- | --- |
 | `constitution/` | The Constitution of the Republic of Vanuatu, one file per article (`art-005.md`), with `preamble.md` and the schedules | `constitution/art-005.md` |
-| `laws/cap-<n>-<slug>/` | A consolidated Act by its chapter number in the Laws of the Republic of Vanuatu (Consolidated Editions), one file per section; each edition the Parliament publishes is one commit | `laws/cap-135-penal-code/s-001.md` |
+| `laws/cap-<n>-<slug>/` | A consolidated Act by its chapter number in the Laws of the Republic of Vanuatu (Consolidated Editions), one file per section; each edition the Parliament publishes is one commit | `laws/cap-161-trade-unions/s-005.md` |
+| `laws/act-<year>-<number>-<slug>/` | The same for a consolidated Act that has no chapter number (most Acts after 2006) | `laws/act-2012-025-companies/s-001.md` |
 | `acts/<year>/<number>-<slug>/` | An Act as passed (the sessional Act), by year and Act number | `acts/2019/012-.../s-001.md` |
 | `subsidiary/<year>/<number>-<slug>/` | Regulations and statutory orders, by year and order number | `subsidiary/2025/190-official-salaries-amendment-order/text.md` |
 
