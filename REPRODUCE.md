@@ -1,68 +1,38 @@
 # How this repository was made (Vanuatu)
 
-This file is written by the build on 2026-10-30, the day the source data was retrieved.
-
 ## Sources
 
-| Source | Address | Retrieved | Licence |
+| Source | Address | What we take | Terms |
 | --- | --- | --- | --- |
-| Parliament of Vanuatu: Constitution (Consolidated Edition 2020) | <https://parliament.gov.vu/images/constitution.pdf> | 2026-10-30 | Official text of the Constitution published by the Parliament; site states no reuse terms. |
+| Parliament of Vanuatu: Constitution (Consolidated Edition 2020) | <https://parliament.gov.vu/constitution> | the Constitution, one version (2020-04-29) | see LICENSE |
+| Parliament of Vanuatu: Bills & Laws archive | <https://parliament.gov.vu/bills-laws?tab=acts> | Acts as passed, consolidated Acts (Consolidated Editions), regulations and statutory orders | see LICENSE |
 
-Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
+Not used:
 
-## What is in it
+- PacLII (`paclii.org/vu`): answers every request with a Cloudflare challenge (HTTP 403, `cf-mitigated: challenge`, checked 2026-11-26). We do not get round challenges, and do not use archived copies of a blocked site.
+- Gazettes and administrative instruments (appointments, removals, public-holiday declarations): not legal texts for this record.
 
-| Act | Title | Versions | Span |
-| --- | --- | ---: | --- |
-| `constitution` | Constitution of the Republic of Vanuatu | 1 | 2020-04-29 to 2020-04-29 |
+## How it is fetched
 
-The build made 1 commits:
-
-| Commits | Kind |
-| ---: | --- |
-| 1 | first version of an act |
-| 0 | one law on its in-force day |
-| 0 | changes no amendment note explains, credited to the publisher |
-
-Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-10-30.
-- 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 3 laws in the record.
-- 1 tags.
-
-## Dates
-
-Each commit is dated at noon (Pacific/Efate) on the day the change took effect. The other dates, enacted and published, are trailers.
-
-When a law gives no date of its own, the default rule applies: Interpretation Act [Cap 132]: an Act commences on publication in the Gazette unless it provides otherwise (to verify) http://www.paclii.org/vu/legis/consol_act/ia138/
+`tools/fetch_runner.py` (with `tools/net.py`) reads the archive's list pages, each document's record page, then the document files. Pacing: one request in flight, one second apart, raised one step at a time to at most five in flight after 150 clean answers in a row; halved on a timeout or 5xx, dropped to one with a pause on 429 or 503, and stopped on 403 or a challenge page. Every answer is cached by URL.
 
 ## How the history is built
 
-`tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
+`tools/vu_build.py` turns the cache into commits and appends them to `main` with `git fast-import` (fast-forward only):
 
-- Corpus: sha256 `69b68adc35169b86b4031ed606a331286d2663335ab9009b0c1efe7c2f1c98c1` (66436 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `a4faa25af85facb64b956b372f6b528aafdd7ec1`, `check.py` `3e59cb6f05eccb94a9ec14431a7f6781221e83ef`, `on.py` `644a6c0857fbcc72562032b58d57aa113fee0641`.
-- Python 3.12.10; git version 2.46.0.windows.1.
+- Text: the PDF's own text layer, as the Parliament publishes it. Many older files are scans whose text layer the publisher made with ABBYY FineReader; that text is taken as it is, with its recognition errors, and each commit names the producer. We run no OCR: a file without a text layer is held.
+- Sections: the text is cut at numbered sections 1, 2, 3 ... in order; where it does not divide cleanly the law is one `text.md`. Page numbers are removed; nothing else is changed.
+- Dates: the record's own "Document date", or a commencement, in-force, assent or edition-commenced day printed in the text, named in `In-force-basis:`. A document with no such day is held (listed in the build's `held.json`), never dated by the day we fetched it.
+- Layout: see [STRUCTURE.md](STRUCTURE.md).
 
-## Checks
-
-Not yet run for this build.
-
-No second build of this corpus has been compared yet.
+The Constitution commit was made earlier by `tools/build.py` from `tools/sources.json` (see `tools/SCHEMA.md`).
 
 ## Decisions made by hand
 
-- English text built; French and Bislama official texts exist.
-- Phase 1 stub: the Constitution as in the Consolidated Edition 2006 is the oldest version available, credited to the publisher; it is dated 2006-08-31, the earliest Internet Archive capture of that edition on PacLII, because the edition carries no day of its own.
-- Not yet applied: Constitution (Fifth Amendment) Act 2006 (Act 24 of 2006), Constitution (Sixth)(Amendment) Act 2013 (Act 27 of 2013), and the Constitution (Eighth)(Amendment) Act No. 21 of 2023 approved at the 29 May 2024 referendum.
+- English text built; French texts exist for many documents and are not yet part of this record.
+- Not yet applied to the Constitution: the Constitution (Eighth)(Amendment) Act No. 21 of 2023, approved at the 29 May 2024 referendum.
+- Case law (Supreme Court, Court of Appeal) is published only on PacLII, which is blocked to us; none is held.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
-
-No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
-
-The commit messages are written by `build.py` from the source data.
-
-Model use at data-build time:
-- none: parsing is deterministic code; no model wrote or edited legal text.
+No model wrote, translated or corrected legal text, and no model runs at build time. The commit messages are written by the build from the source records.

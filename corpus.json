@@ -1,0 +1,29 @@
+{
+  "corpus": "vu/national/acts",
+  "name": "Laws of the Republic of Vanuatu (Constitution, consolidated Acts, sessional Acts and subsidiary legislation)",
+  "label": "Vanuatu",
+  "language": "en",
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "dates": {
+    "commit": "in-force day stated by the record (Document date on the Parliament record, or a commencement, in-force, assent or edition-commenced day printed in the text)",
+    "other_trailers": ["In-force-basis"],
+    "time": "12:00 Pacific/Efate (+1100)",
+    "before_1970": "clamped to 1970-01-01, real day in subject and In-force",
+    "undated": "held, never dated by retrieval"
+  },
+  "author": {
+    "act": "the Act or order itself",
+    "consolidated": "the publisher, Parliament of the Republic of Vanuatu (Kind: publisher)"
+  },
+  "layout": {
+    "constitution": "constitution/art-NNN.md",
+    "consolidated": "laws/cap-<n>-<slug>/s-NNN.md",
+    "acts": "acts/<year>/<number>-<slug>/s-NNN.md",
+    "subsidiary": "subsidiary/<year>/<number>-<slug>/s-NNN.md"
+  },
+  "sources": [
+    "https://parliament.gov.vu/bills-laws (Bills & Laws archive)",
+    "https://parliament.gov.vu/constitution"
+  ]
+}

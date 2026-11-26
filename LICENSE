@@ -1,17 +1,23 @@
-The legal text is the Constitution of the Republic of Vanuatu, Consolidated English Version (Laws of the
-Republic of Vanuatu, Consolidated Edition 2020, "Order commenced on 29th April 2020"), as published by the
-Parliament of the Republic of Vanuatu:
+The tools, README and other material added by Lexifina are released under CC0 1.0 (public domain
+dedication): https://creativecommons.org/publicdomain/zero/1.0/
 
-  Source: https://parliament.gov.vu/images/constitution.pdf, retrieved 30 October 2026.
+The legal texts keep their own terms:
 
-The Parliament's website states no terms of reuse for this text (its robots.txt is absent and its
-"Terms & Conditions" page is missing), and Vanuatu's Copyright and Related Rights Act No. 42 of 2000
-has no clause excluding legislation from protection. The text is reproduced unchanged as the official
-publication of the nation's supreme law, with attribution to the Parliament of Vanuatu. If the Parliament
-or the Government of Vanuatu asks for its removal, it will be removed.
+1. Parliament of the Republic of Vanuatu, https://parliament.gov.vu (the Constitution, Acts, consolidated
+   Acts, regulations and orders in constitution/, laws/, acts/ and subsidiary/).
+   The site's Terms & Conditions (https://parliament.gov.vu/terms, last updated 19 November 2026, based on
+   the Parliament of Vanuatu ICT Policy of June 2026) state that the site's content is the property of the
+   Parliament of Vanuatu (Government of Vanuatu), protected by the Copyright and Related Rights Act No. 42
+   of 2000; they require a written licence only for commercial use of Parliament's photographs, video,
+   livestreams and other media, and they ask readers to rely, where it matters, on the official texts:
+   Acts as published in the Official Gazette. Vanuatu's Copyright and Related Rights Act No. 42 of 2000
+   has no clause excluding legislation from protection. The texts are reproduced unchanged, for
+   non-commercial public information, with attribution to the Parliament of Vanuatu. If the Parliament or
+   the Government of Vanuatu asks for their removal, they will be removed.
 
-Changes made by Lexifina: the text layer of the PDF was converted to one Markdown file per article;
-page headers and page numbers were removed; broken dash glyphs were normalised; and wrapped lines were
-joined into paragraphs. No model wrote or edited any legal text.
+   An earlier version of those terms (seen 3 November 2026, no longer published) said not to republish
+   or redistribute material from the site; the current terms do not.
 
-The tools, README and other material added by Lexifina are released under CC0 1.0.
+Changes made by Lexifina: each PDF's own text layer (for scanned files, the text the publisher made with
+ABBYY FineReader) was split into one Markdown file per section; page numbers were removed. No OCR was run
+by us, and no model wrote or edited any legal text.
