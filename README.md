@@ -5,11 +5,11 @@
 <img alt="Vanuatu law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-The law of Vanuatu as a git history: one file per article, one commit per version on the day it took effect, and the act that made each change as the commit's author. So far it holds one law, the Constitution, in one version: the oldest text available here, credited to its publisher because the earlier texts are not here. A later version would be added as a new commit, so that `git log` and `git blame` show each change from this version on.
+The law of Vanuatu as a git history: one file per article, one commit per version on the day it took effect, and the act that made each change as the commit's author. It holds the Constitution and, from the Parliament's Bills & Laws archive, consolidated Acts of the Laws of the Republic of Vanuatu that the record dates (more are added as the archive is read; see [`STRUCTURE.md`](STRUCTURE.md)).
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Vanuatu's national law, which global-law reads at `vanuatu/national/acts/`.
 
-**What is in it now:** the Constitution of the Republic of Vanuatu in one version, the Consolidated Edition 2020, in force from 29 April 2020, in 98 files: the preamble, 95 articles and 2 schedules. [`constitution/README.md`](constitution/README.md) lists every file; [`data/versions.json`](data/versions.json) records the version and its source.
+**What is in it now:** the Constitution (Consolidated Edition 2020) and consolidated Acts in `laws/`, with Acts, regulations and orders in `acts/` and `subsidiary/` as they are dated; consolidated Acts whose edition has no stated day are held, not guessed. See [`STRUCTURE.md`](STRUCTURE.md) and [`REPRODUCE.md`](REPRODUCE.md).
 
 The Constitution is in `constitution/`, one file per article (`constitution/art-005.md` is Article 5, Fundamental rights and freedoms of the individual), with `preamble.md`, `sch-1.md` and `sch-2.md` (the schedules on electing the President and the Prime Minister).
 
@@ -63,7 +63,7 @@ The version is credited to the publisher, the Parliament of the Republic of Vanu
 
 - **Earlier versions.** The text as in force at independence and after each amending Act is folded into the 2020 consolidation, so `git log` shows no change and no line is credited to an amending Act.
 - **The 2023 amendment.** The Constitution (Eighth) (Amendment) Act No. 21 of 2023 (Articles 17A and 17B), approved by referendum on 29 May 2024, is not in the 2020 text and is not here.
-- **Other laws.** Only the Constitution is here: no other Acts of Parliament, subsidiary legislation or case law.
+- **Other laws.** Consolidated Acts amended since they were made (the Penal Code and Criminal Procedure Code among them) are held until a day for their edition is found; no case law (PacLII, its only publisher, answers with a Cloudflare challenge).
 - **Chapter headings in place.** Each chapter heading is the last line of the file before the chapter's first article (`preamble.md` ends with Chapter 1's), and some articles keep several subarticles on one line.
 
 ## Sources
@@ -71,6 +71,7 @@ The version is credited to the publisher, the Parliament of the Republic of Vanu
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
 | [Parliament of the Republic of Vanuatu](https://parliament.gov.vu/images/constitution.pdf) | Official consolidation: Laws of the Republic of Vanuatu, Consolidated Edition 2020 | no, the 2020 consolidation only | The Constitution's Consolidated English Version, as a PDF with a text layer, retrieved 30 October 2026 |
+| [Parliament of the Republic of Vanuatu: Bills & Laws](https://parliament.gov.vu/bills-laws?tab=acts) | Official archive: consolidated Acts (Consolidated Editions 2006 to 2025), regulations and statutory orders | one edition per Act | PDFs with the publisher's text layer; no OCR |
 
 ## Licence
 

@@ -26,8 +26,12 @@ while True:
     loc = run("git", "-C", REPO, "rev-parse", "main").stdout.strip()
     rem = run("git", "-C", REPO, "ls-remote", "origin", "refs/heads/main").stdout.split()
     if not (rem and rem[0] == loc):
-        p = run("git", "-C", REPO, "push", "-q", "origin", "main")
-        rem = run("git", "-C", REPO, "ls-remote", "origin", "refs/heads/main").stdout.split()
+        for attempt in range(4):
+            p = run("git", "-C", REPO, "push", "-q", "origin", "main")
+            rem = run("git", "-C", REPO, "ls-remote", "origin", "refs/heads/main").stdout.split()
+            if rem and rem[0] == loc:
+                break
+            time.sleep(60)
         log(f"push {'OK' if rem and rem[0] == loc else 'MISMATCH'} {loc[:10]} {p.stderr.strip()[-200:]}")
     done = open(LOG, encoding="utf8").read()
     if ("fetch DONE" in done or "REFUSED" in done) and "nothing new" in out:
