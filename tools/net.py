@@ -1,6 +1,6 @@
 """Cached fetcher for parliament.gov.vu with adaptive concurrency.
 
-Starts at 1 request in flight, 1 s apart. After 150 clean answers in a row it allows one more
+Starts at 1 request in flight, 1 s apart. After 60 clean answers in a row it allows one more
 in flight (up to MAX). A timeout or 5xx drops it to half and pauses 30 s; 429/503 drops it to 1
 and pauses 120 s (doubling). 403 or a challenge page raises Refused: the runner stops.
 """
@@ -50,7 +50,7 @@ class Pace:
             self.inflight -= 1
             if kind == "ok":
                 self.ok += 1
-                if self.ok >= 150 and self.level < MAX:
+                if self.ok >= 60 and self.level < MAX:
                     self.level += 1; self.ok = 0
                     _log(f"PACE up to {self.level} in flight")
             elif kind == "slow":
