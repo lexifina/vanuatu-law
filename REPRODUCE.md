@@ -12,7 +12,7 @@ Not used:
 - PacLII (`paclii.org/vu`): answers every request with a Cloudflare challenge (HTTP 403, `cf-mitigated: challenge`, checked 2026-11-26). We do not get round challenges, and do not use archived copies of a blocked site.
 - Gazettes and administrative instruments (appointments, removals, public-holiday declarations): not legal texts for this record.
 
-Terms: an earlier version of the Parliament's terms (seen 3 November 2026) said not to republish material from the site, and this source was held. The terms were replaced on 19 November 2026; Lexifina (Alan) confirmed on 26 November 2026 that the hold is lifted. See LICENSE.
+Terms: an earlier version of the Parliament's terms (seen 3 November 2026) said not to republish material from the site, and this source was held. The terms were replaced on 19 November 2026; the hold was lifted on 26 November 2026 (approved 2026-11-26). See LICENSE.
 
 ## How it is fetched
 
