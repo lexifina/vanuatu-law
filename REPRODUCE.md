@@ -32,7 +32,6 @@ The Constitution commit was made earlier by `tools/build.py` from `tools/sources
 
 - English text built; French texts exist for many documents and are not yet part of this record.
 - Not yet applied to the Constitution: the Constitution (Eighth)(Amendment) Act No. 21 of 2023, approved at the 29 May 2024 referendum.
-- None is held.
 
 ## What AI did and did not do
 
